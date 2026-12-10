@@ -28,9 +28,8 @@ D(x)=\min_{y\in\Omega(x)}\min_c I^c(y)
 
 The patch size is calculated using:
 
-\[
-7+2(k\bmod 5)
-\]
+7+2(k mod 5)
+
 
 For this experiment, the selected patch size is **11**.
 
